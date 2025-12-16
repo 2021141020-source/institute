@@ -1,0 +1,133 @@
+/* — Fondo y tipografía global de la página */
+body {
+    font-family: Arial;
+    background: #3e4a7b;
+}
+/* — Tarjeta/contenedor del formulario */
+fieldset {
+    width: 250px;
+    margin: 0 auto;
+    border: none;
+    padding: 10px 10px 10px 0;
+    background-color: hsl(0, 0%, 100%);
+    margin-left: 0px;
+    margin: 1px 0px;
+    border-radius: 5px;
+}
+.contenido {
+    background-color: rgb(255, 255, 255);
+    width: 285px;
+    padding: 0px 36px 50px 2px;
+    margin: 3px auto;
+    border-radius: 5px;
+}
+/* — Estilo general todo los tablas de usuario y password */
+input {
+    display: block;
+    border: none;
+    margin: 20px 20px;
+    width: 270px;
+    background-color: #eaeaea;
+    padding: 15px 0;
+    text-align: center;
+    text-align: 18px;
+    font-size: 18px;
+    border-radius: 4px;
+    align-items: center;
+}
+/* — Estilo del seleccionar (lista desplegable) */
+select {
+    display: block;
+    border: none;
+    margin: 20px 20px;
+    width: 270px;
+    background-color: #359fef;
+    padding: 15px 0;
+    text-align: center;
+    text-align: 18px;
+    font-size: 18px;
+    border-radius: 4px;
+    align-items: center;
+}
+/* — Estilo de cada boton dentro del seleccione */
+option {
+    display: block;
+    border: none;
+    margin: 20px 20px;
+    width: 270px;
+    background-color: #e5e5e5;
+    padding: 15px 0;
+    text-align: center;
+    text-align: 18px;
+    font-size: 18px;
+    border-radius: 4px;
+    align-items: center;
+    font-size: 8pt;
+    font-family: verdana, arial, helvetica;
+}
+/* — Título del formulario (“Iniciar Sesión”) */
+legend {
+    width: 100%;
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    color: #000000;
+}
+/* — Subtítulo (“sistema de gestión académico”) */
+p {
+    width: 100%;
+    text-align: center;
+    font-size: 15px;
+    font-weight: bold;
+    color: #2100f5;
+    font-weight: bold;
+}
+/* — Botón “INGRESAR” */
+input[type="submit"] {
+    background-color: #050ccc;
+    color: rgb(244, 207, 207);
+    cursor: pointer;
+}
+/* — Selecciona etiqueta <contenido> (no clase). Probable error tipográfico */
+contenido .img {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+/* — Cualquier elemento con clase .img */
+.img {
+    display: none;
+}
+/* — Estilo base de cajas de alerta */
+.alert {
+    font-family: Helvetica, sans-serif;
+    font-size: .85rem;
+    padding: 15px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+}
+/* — Alerta informativa (azul) */
+.alert-info {
+    color: #0c5460;
+    background-color: #d1ecf1;
+    border-color: #bee5eb;
+}
+/* — Alerta de error (roja) */
+.alert-danger {
+    color: #721c24;
+    background-color: #f8d7da;
+    border-color: #f5c6cb;
+    margin: 20px 20px;
+    width: 270px;
+    padding: 15px 0;
+    text-align: 18px;
+    font-size: 18px;
+    border-radius: 4px;
+    align-items: center;
+}
+/* — Selector muy específico e inefectivo:en <option> no se renderiza <b>; esta regla no se aplicará */
+select option b .propio {
+    font-size: 1.7rem;
+    padding-right: 1rem;
+    background-color: red;
+}
